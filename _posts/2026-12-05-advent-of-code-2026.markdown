@@ -1,0 +1,7 @@
+---
+layout: post
+title:  "Advent of Code 2026"
+date:   2026-12-05 19:50:00 Europe/London
+---
+
+[Advent of Code](https://adventofcode.com/) is back once again. For the 2026 edition, I am solving the puzzles using [Ruby](https://www.ruby-lang.org/en/). It's a language that I am not very familiar with, so I am using the contest as a chance to teach myself. You can find my solutions to the puzzles in my [GitHub repo](https://github.com/garyjbelcher/advent-of-code-2026).
